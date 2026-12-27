@@ -1,0 +1,4 @@
+Risk ID,Risk,Risk Level,Treatment Action,Priority,Responsible Team,Treatment Status
+R001,Unauthorized Access,High,Immediate risk mitigation required,Critical,Security Team,Pending
+R002,Data Breach,High,Immediate risk mitigation required,Critical,Security Team,Pending
+R003,Phishing Attack,Medium,Implement additional security controls,Medium,IT Security Team,Pending

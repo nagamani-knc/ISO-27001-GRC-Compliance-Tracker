@@ -1,0 +1,4 @@
+Risk ID,Asset,Risk,Likelihood,Impact,Control,Status,Risk Score,Risk Level
+R001,Employee Laptop,Unauthorized Access,4,5,Access Control,Open,20,High
+R002,Company Database,Data Breach,3,5,Data Protection,In Progress,15,High
+R003,Email Server,Phishing Attack,4,3,Security Awareness,Open,12,Medium

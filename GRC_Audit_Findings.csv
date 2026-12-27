@@ -1,0 +1,4 @@
+Finding ID,Finding,Severity,Department,Status,Remediation
+AUD001,No regular access review,High,IT,Open,Conduct periodic user access reviews
+AUD002,Security awareness training incomplete,Medium,HR,In Progress,Complete employee security training
+AUD003,Backup testing not documented,Low,IT Operations,Open,Document and test backup procedures

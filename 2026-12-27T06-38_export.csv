@@ -1,0 +1,6 @@
+﻿,Control ID,Control Name,Purpose,Status
+0,A.5.15,Access Control,Manage access to information,Implemented
+1,A.5.24,Incident Management Planning,Prepare for security incidents,In Progress
+2,A.6.3,Information Security Awareness,Train employees on security,Pending
+3,A.8.13,Information Backup,Protect important business data,Implemented
+4,A.8.15,Logging,Record important system activities,In Progress
